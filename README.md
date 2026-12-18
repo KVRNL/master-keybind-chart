@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.8** — 2026-12-17
+  - Now connects to KVRNL's new home servers for license checks, usage info and problem reports.
+  - Lighter in the background: the app no longer keeps a connection open all the time, and simply re-checks your key every few minutes.
+
 **v2.0.7** — 2026-09-26
   - When the app checks your license, it now also says which version you're running and whether it's just starting up.
   - The app now shares basic usage info with KVRNL, like which features you use and basic PC details such as your Windows version and screen size. It never sends what you type into keys, your profile names or your files. You can turn it off any time in Settings, under Your data.
@@ -100,17 +104,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Undo: clearing a key, clearing everything, importing, and deleting a profile can all be undone from the popup that appears.
   - Import now understands files from older versions, new profile files, and full backups. Settings has a one-click backup of every profile.
   - Your existing profiles, bindings, theme and effect carry over automatically.
-
-**v2.0.3** — 2026-09-05
-  - Fixed: creating a new profile from the profile dropdown did nothing. It now opens a small name box in the app and works.
-  - Fixed: clicking anywhere on a key now starts editing it, not just the lower half.
-  - Fixed: pasting text into a key now pastes plain text on one line, so nothing odd gets stuck in the key.
-  - Fixed: the right-click menu no longer runs off the edge of the window.
-  - Fixed: Import now trims anything too long to fit on a key, the same as typing does.
-  - Fixed: the Quit button on the activation screen had a bright cyan outline. It's the intended subtle grey now.
-  - Fixed: pressing Enter twice on the activation screen could send the activation twice.
-  - Removed the Share button. It copied a link that only worked on your own PC. Use Export to share a layout.
-  - Under the hood: smoother license checks, and a couple of startup edge cases tightened up.
 
 Full history → **[kvrnl.io/changelog/master-keybind-chart](https://kvrnl.io/changelog/master-keybind-chart/)**
 
