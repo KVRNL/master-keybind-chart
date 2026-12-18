@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.9** — 2026-12-17
+  - If KVRNL removes access for a banned account or computer, the app can now uninstall itself from that computer. A notice is always shown first.
+  - Your own charts and any files you exported are never touched by this.
+
 **v2.0.8** — 2026-12-17
   - Now connects to KVRNL's new home servers for license checks, usage info and problem reports.
   - Lighter in the background: the app no longer keeps a connection open all the time, and simply re-checks your key every few minutes.
@@ -91,19 +95,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 **v2.0.5** — 2026-09-06
   - Fixed: the app name in the top-left corner was squashed onto one line. It now sits cleanly on two.
-
-**v2.0.4** — 2026-09-06
-  - Completely rebuilt layout. The keyboard now auto-fits your window, so nothing gets cut off at the edges no matter the size.
-  - New editing flow: click any key and a small editor pops up next to it. Enter saves, Tab jumps to the next key, Esc cancels. You can see what you're typing on the key as you go.
-  - Layers: record what a key does while Shift, Ctrl or Alt is held. Small coloured dots show which keys have combos.
-  - Profiles moved to a side panel with rename, duplicate, export and delete. Every profile shows how many keys it has bound.
-  - New Bindings list under the keyboard shows everything in the current profile. Click a row to jump to that key, or copy the whole chart as plain text.
-  - Search: type a key or an action and matching keys light up while everything else dims.
-  - Settings panel: 9 themes, effects, text size, keyboard layout (Compact / TKL with arrows / Full with numpad), auto-fit or manual key size, and editing preferences.
-  - Report a problem from inside the app (Settings), with an optional screenshot. Check for updates from Settings too.
-  - Undo: clearing a key, clearing everything, importing, and deleting a profile can all be undone from the popup that appears.
-  - Import now understands files from older versions, new profile files, and full backups. Settings has a one-click backup of every profile.
-  - Your existing profiles, bindings, theme and effect carry over automatically.
 
 Full history → **[kvrnl.io/changelog/master-keybind-chart](https://kvrnl.io/changelog/master-keybind-chart/)**
 
