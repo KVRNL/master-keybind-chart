@@ -71,6 +71,14 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.10** — 2026-12-18
+  - A fresh look that matches the other KVRNL apps. Your chart colour now colours just the keyboard, and the Light chart colour is finished.
+  - Settings now opens in its own window with a list of sections down the left, including new General and Account sections.
+  - New: Start with Windows (off unless you turn it on).
+  - Account shows your license status, your key (mostly hidden) and this PC, with copy buttons.
+  - Report a problem now asks what kind of problem it is and how bad it is, with a one-line summary.
+  - Updates now shows what's new in recent versions.
+
 **v2.0.9** — 2026-12-17
   - If KVRNL removes access for a banned account or computer, the app can now uninstall itself from that computer. A notice is always shown first.
   - Your own charts and any files you exported are never touched by this.
@@ -92,9 +100,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Stronger license protection: the app stays fully locked until your key is confirmed.
   - Fixed: after closing the getting-started tip, the keyboard could flicker between two sizes nonstop. It now stays steady at every window size.
   - If the window is very small, the keyboard now scrolls instead of getting cut off at the edges.
-
-**v2.0.5** — 2026-09-06
-  - Fixed: the app name in the top-left corner was squashed onto one line. It now sits cleanly on two.
 
 Full history → **[kvrnl.io/changelog/master-keybind-chart](https://kvrnl.io/changelog/master-keybind-chart/)**
 
